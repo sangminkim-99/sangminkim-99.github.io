@@ -1,0 +1,82 @@
+<!DOCTYPE HTML>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+  <title>SNU ZERO - Sang Min Kim</title>
+
+  <meta name="author" content="Sang Min Kim">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sang Min Kim's contributions to SNU ZERO, the autonomous driving club at Seoul National University: vision (2019) and SLAM (2022) on the ERP42 platform with ROS.">
+  <link rel="canonical" href="https://sangminkim-99.github.io/snuzero/">
+
+  <link rel="stylesheet" type="text/css" href="../stylesheet.css">
+  <link rel="icon" type="image/svg+xml" href="../images/favicon.svg">
+  <style>
+    .photo { width:100%; border-radius:8px; display:block; }
+    .caption { font-size:13px; color:#777; text-align:center; margin-top:6px; }
+    .meta { color:#666; }
+    .role { font-weight:700; }
+    ul.contrib { padding-left:20px; margin-top:6px; }
+    ul.contrib li { margin-bottom:4px; }
+    .diagram { width:100%; border:1px solid #ddd; border-radius:8px; display:block; margin-top:14px; }
+    .cards { display:flex; gap:12px; margin-top:10px; }
+    .card { flex:1; display:flex; align-items:center; gap:12px; padding:12px; border:1px solid #ddd; border-radius:8px; color:inherit; }
+    .card .thumb { width:96px; height:54px; overflow:hidden; border-radius:8px; display:flex; align-items:center; justify-content:center; font-size:28px; background:#f2f4f8; flex-shrink:0; }
+    .card .thumb img { width:100%; height:100%; object-fit:cover; }
+    .card b { display:block; }
+    .card span { font-size:13px; color:#666; }
+    @media (max-width:600px) { .cards { flex-direction:column; } }
+  </style>
+</head>
+
+<body>
+
+  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+    <tr>
+      <td style="padding:20px">
+        <p><a href="../">&larr; Sang Min Kim</a></p>
+        <div style="text-align:center"><h1 class="name">SNU ZERO</h1></div>
+        <p class="meta" style="text-align:center">
+          Autonomous Driving Club, Seoul National University &nbsp;·&nbsp; 2019, 2022<br>
+          ERP42 platform &nbsp;·&nbsp; ROS (C++ / Python)
+        </p>
+
+        <img class="photo" src="assets/katri.jpg" alt="SNU ZERO team at the 2022 International Student Car Competition">
+        <p class="caption">2022 International Student Car Competition (K-City)</p>
+
+        <p>With club members, we built a full ROS-based autonomous driving stack on the ERP42 platform (perception, localization, mission decision, path planning and control) and raced it in national student competitions. Below is my part of that work.</p>
+
+        <h2 class="heading">2022 &nbsp;<span class="meta" style="font-size:16px;font-weight:400">SLAM Team Lead</span></h2>
+        <p class="meta">International Student Car Competition (K-City preliminary &amp; final) · FMTC Challenge</p>
+        <ul class="contrib">
+          <li>LiDAR point cloud preprocessing and costmap generation for the planner</li>
+          <li>GPS-IMU fusion for vehicle localization</li>
+          <li>LiDAR cone detection for the rubber-cone track</li>
+          <li>Sensor driver setup and integration with the vision and planning modules</li>
+        </ul>
+        <p>At K-City, a LiDAR connection failure ended our run. Building on this, the club added a system status monitor the following year, and the 2023 team placed 2nd.</p>
+        <img class="photo" src="assets/cone_track.jpg" alt="Rubber-cone track at K-City" style="margin-top:14px;height:300px;object-fit:cover">
+        <p class="caption">Rubber-cone track at K-City</p>
+
+        <h2 class="heading">2019 &nbsp;<span class="meta" style="font-size:16px;font-weight:400">Vision</span></h2>
+        <p class="meta">University autonomous vehicle competition · <a href="https://github.com/ZEROSNU/zer2019">code</a></p>
+        <ul class="contrib">
+          <li>Camera setup and homography for a bird's-eye view</li>
+          <li>Lane, stop-line and crosswalk detection</li>
+          <li>Local map generation from vision output</li>
+        </ul>
+        <a href="assets/architecture_2019.jpg"><img class="diagram" src="assets/architecture_2019.jpg" alt="ZERO 2019 ROS node architecture"></a>
+        <p class="caption">ZERO 2019 ROS node architecture (sensors &rarr; perception &rarr; mission master &rarr; planner &rarr; controller)</p>
+
+        <h2 class="heading">Teaching</h2>
+        <p>Ran tutorials for new club members.</p>
+        <div class="cards">
+          <div class="card"><div class="thumb">🤖</div><div><b>ROS Tutorial</b><span>ROS basics for new members</span></div></div>
+          <a class="card" href="https://github.com/tkdals9082/ZERO_GIT_TUTORIAL"><div class="thumb"><img src="assets/git_tutorial.jpg" alt="Git &amp; Editor slides"></div><div><b>Git &amp; Editor</b><span>Git, VSCode and Vim for new members (Nov 2019)</span></div></a>
+        </div>
+
+      </td>
+    </tr>
+  </tbody></table>
+</body>
+
+</html>
